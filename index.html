@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoteLens | Study search</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f2;color:#163538;font:16px/1.5 system-ui}main{max-width:740px;margin:auto;padding:5vh 18px}header{display:flex;justify-content:space-between;align-items:center}b{font-size:22px}small{color:#066b5d;font-weight:650;letter-spacing:1px}h1{font: bold clamp(32px,6vw,46px) Georgia;margin:36px 0 8px}form,article{background:white;padding:22px;border-radius:18px;margin:16px 0;border:1px solid #d6e3df}label{font-weight:600}textarea,input,button{font:inherit;border-radius:9px;border:1px solid #bed0cd;padding:12px;width:100%;margin:7px 0 15px;color:inherit}textarea{resize:vertical}button{cursor:pointer;background:#086859;color:white;font-weight:650;margin:0;border:none}button:hover{background:#104943}article p{margin:6px 0;overflow-wrap:anywhere}article{border-left:5px solid #39a68a;overflow-wrap:anywhere}h2{font-size:20px}
+</style><main><header><b>◈ NoteLens</b><small>OFFLINE SEARCH</small></header>
+<h1>Ask your study notes</h1>Paste one fact per line. Find the original wording and its line number.
+<form method="post" action="/#answers"><label>Your notes<textarea required name="notes" rows="7">@notes@</textarea></label>
+<label>Question<input required name="question" value="@question@"></label><button>Find passages →</button></form>
+<section id="answers">@results@</section><small>LOCAL ONLY · NO API KEY</small></main></html>
