@@ -1,0 +1,5 @@
+A stack follows LIFO, meaning last in, first out.
+A queue follows FIFO, meaning first in, first out.
+Binary search halves the search range in a sorted array.
+A stack supports push and pop operations.
+A linked list connects nodes using pointers.
